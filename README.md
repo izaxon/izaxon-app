@@ -43,7 +43,7 @@ Projektkorten finns direkt i `index.html`, så länkarna fungerar även utan Jav
 
 Stilen finns i `styles.css`. Beteenden som installation och uppdatering finns i `app.js`.
 
-Palmemordet-kortet har två separata länkar: rapporten är kortets primära mål och YouTube-länken ligger i kortets sidfot. Kort med flera mål använder `article` och klasserna `project-card-with-links`, `project-main-link` och `project-video-link`, så att länkarna förblir självständiga utan nästlade `a`-element.
+Palmemordet-kortet har två separata länkar: rapporten är kortets primära mål och YouTube-länken ligger i kortets sidfot. Dig Man och Skreeky har på samma sätt en GitHub-länk i sidfoten. Kort med flera mål använder `article` och klasserna `project-card-with-links`, `project-main-link` och `project-video-link`, så att länkarna förblir självständiga utan nästlade `a`-element.
 
 ## Design
 
