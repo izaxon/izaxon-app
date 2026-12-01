@@ -1,5 +1,5 @@
 /* Bump VERSION whenever a file in APP_SHELL changes. */
-const VERSION = '2026-11-11-1';
+const VERSION = '2026-12-01-1';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = `izaxon-app-shell:${SCOPE.pathname}:`;
 const CACHE_NAME = `${CACHE_PREFIX}${VERSION}`;
@@ -16,6 +16,7 @@ const APP_SHELL = [
   './assets/icons/favicon-32.png',
   './assets/icons/icon-maskable-512.png',
   './assets/projects/havn-board.png',
+  './assets/projects/digman-title.png',
   './assets/projects/qrit-icon.png',
   './assets/projects/skreeky-talk.png',
   './assets/projects/moonward-scene.png',
